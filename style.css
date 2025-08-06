@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+.main{
+    background-image:url("assests/images/background.jpg") ;
+    
+    background-repeat: no-repeat;
+    height: 70vh;
+    background-size: max(1000px,100vw );
+    position: relative;
+}
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Martel Sans", sans-serif;
+}
+.main .box{
+    height:70vh;
+    width: 100%;
+    opacity:0.6;
+    background-color: black;
+    position: absolute;
+    top: 0;
+    
+    
+}
+nav{
+    display: flex;
+    max-width: 60vw;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+    height: 102px;
+}
+nav img{
+    position: relative;
+    z-index: 10;
+}
+nav button{
+    position: relative;
+    z-index: 10;
+}
+.main .text{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    height: 80%;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    font-family: "Martel Sans", sans-serif;
+    padding: 0 30px;
+    gap: 23px;
+}
+body{
+    background-color: black;
+}
+.line{
+    height: 7px;
+    background-color: grey;
+     
+     border-bottom-left-radius:50% 100% ;  
+     border-bottom-right-radius: 50% 100%;
+}
+.Trending{
+    font-family: "Martel Sans", sans-serif;
+    font-size:24px ;
+    font-weight: 500;
+    color: white;
+    padding:30px;
+    margin: 0 100px;
+}
+.rank{
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    font-size: 100px;
+    font-weight: bold;
+    color: black;
+    text-shadow: 2px 2px 8px rgba(233, 227, 227, 0.8);
+    font-family: Arial, sans-serif;
+    -webkit-text-stroke: 4px white;
+    
+}
+.lists li{
+    position: relative;
+    border-radius: 8px;
+}
+.lists{
+    
+      
+    margin: 0 100px;
+}
+.lists::-webkit-scrollbar {
+    display: none;
+}
+.more{
+    color: white;
+    font-family: "Martel Sans", sans-serif;
+    font-size: 24px;
+    margin: 30px 100px;
+    font-weight: 500;
+    padding: 30px;
+
+}
+.box1{
+    color: grey;    
+    font-size: 16px;    
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+margin-bottom: 20px;
+}
+.head{
+    font-size: 24px;
+    font-weight: 500;
+    font-family: "Martel Sans", sans-serif;
+    
+}
+.boxes{
+    min-height: 100px;
+    min-width :200px;;
+    padding: 20px;
+    
+    border-radius: 8px;    
+    color: rgb(235, 238, 238);
+    background-color: #19182F;
+}
+.content{
+    color: grey;    
+    position: relative;
+}
+.fre{
+    font-size: 24px;
+    font-weight: 500;
+    font-family: "Martel Sans", sans-serif;
+    color: rgb(235, 238, 238);
+    padding: 10px;
+    margin: 10px 100px;
+}
+.que{
+    display: flex;
+    color: white;
+    background-color: #424242;
+    min-height: 50px;
+    gap: 10px;
+    padding: 20px;
+    margin: 0px 150px;
+    justify-content: space-between;
+    font-size: 24px;
+    font-family: "Martel Sans", sans-serif;
+}
+.faq{
+    gap: 20px;
+    display: grid;
+}
+.ready{
+    text-align: center;
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 40px 100px;
+    margin-bottom: 5px;
+}
+.va{
+    text-align: center;
+}
+.q{
+    color:#ffffffb3;
+    font-size:16px ;
+    font-weight: 400;
+    padding: 30px;
+    
+    margin: 0 120px;
+}
+.a{
+    
+    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 5px 30px;
+    margin: 30px 150px;
+    font-size: 14px;
+    
+}
+
